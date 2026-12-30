@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Для тебя 🌹</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#28102a,#09070d 65%);color:#fff;font-family:system-ui,sans-serif;text-align:center;padding:24px}
+main{width:min(100%,520px)}.rose{font-size:clamp(90px,25vw,150px);filter:drop-shadow(0 0 22px #ff4d9b);animation:float 2.4s ease-in-out infinite,glow 2.4s ease-in-out infinite alternate}
+h1{font-size:clamp(30px,8vw,48px);margin:12px 0;color:#ffb4d2;text-shadow:0 0 18px #ff4d9b}
+p{color:#e8cbd8;font-size:17px}
+button{border:1px solid #e98ab5;background:#35162b;color:#ffe7f1;border-radius:999px;padding:12px 20px;font-size:16px;margin:12px;cursor:pointer}
+pre{display:none;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;background:#100d14;border:1px solid #543047;border-radius:14px;padding:16px;color:#ffd6e7;font-size:13px}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-13px) rotate(5deg)}}
+@keyframes glow{from{filter:drop-shadow(0 0 10px #ff4d9b)}to{filter:drop-shadow(0 0 32px #ff4d9b)}}
+</style>
+</head>
+<body>
+<main>
+  <div class="rose" aria-label="Роза">🌹</div>
+  <h1>Для тебя ❤️</h1>
+  <p>Пусть в твоём дне всегда будет немного красоты.</p>
+  <button onclick="document.getElementById('code').style.display =
+    document.getElementById('code').style.display === 'block' ? 'none' : 'block'">
+    Показать код ✨
+  </button>
+  <pre id="code">🌹 Анимированная роза
+Эта страница создана на HTML и CSS.
+Анимация: float и glow.
+Нажми кнопку, чтобы открыть этот блок с кодом.</pre>
+</main>
+</body>
+</html>
